@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/mafiadark666/Downzo.app/releases/latest/download/app-debug.apk",
-  "notes": "Download fix: yt-dlp engine 2026.12.06 bundled + auto-update, YouTube sign-in/bot-check retry with alternate player clients, engine update button in Settings."
+  "versionCode": 4,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/mafiadark666/Downzo.app/releases/latest/download/Downzo-1.4.apk",
+  "notes": "Smaller, faster, safer. APK cut from ~60 MB to ~20 MB (FFmpeg payload removed; merging now uses Android MediaMuxer). Turbo downloads (32 fragments). Live percent/speed/ETA in the notification. Updates are now required — older builds are blocked until you install this one. Release-signed (private 4096-bit key), not debuggable."
 }
